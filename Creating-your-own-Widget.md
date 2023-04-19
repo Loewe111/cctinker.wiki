@@ -185,4 +185,4 @@ local switch = screen:toggleSwitch({x = 1, y = 1, text = "Toggle"})
 
 This is the result:
 
-
+![grafik](https://user-images.githubusercontent.com/78087018/233156269-0be08e70-da3e-47ac-a8ae-bfbd927ea132.png)
