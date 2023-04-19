@@ -175,7 +175,7 @@ function screen:toggleSwitch(args)
 end
 ```
 
-## Using the widget
+# Using the widget
 
 You can use the widget like any other widget. 
 
