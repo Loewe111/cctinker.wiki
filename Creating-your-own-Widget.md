@@ -58,7 +58,7 @@ If your widget can also be clicked, you need to add a `click` function to the wi
 
 As our example widget is a toggle switch, we want to change the state when it is clicked. We can do this by changing the `state` value in the widget table. 
 
-You should also call the `click` function from the arguments, if it is present.
+You should also call the `callback` function from the arguments, if it is present.
 
 ```lua
 function screen:toggleSwitch(args)
@@ -77,8 +77,8 @@ function screen:toggleSwitch(args)
   }
   switchObject.click = function(x, y, button)
     switchObject.state = not switchObject.state -- Toggle the state
-    if args.click then
-      args.click(x, y, button, switchObject.state) -- Call the click function if it exists
+    if args.callback then
+      args.callback(x, y, button, switchObject.state) -- Call the callback function if it exists
     end
   end
 end
@@ -105,8 +105,8 @@ function screen:toggleSwitch(args)
   }
   switchObject.click = function(x, y, button)
     switchObject.state = not switchObject.state -- Toggle the state
-    if args.click then
-      args.click(x, y, button, switchObject.state) -- Call the click function if it exists
+    if args.callback then
+      args.callback(x, y, button, switchObject.state) -- Call the callback function if it exists
     end
   end
   switchObject.draw = function()
@@ -150,8 +150,8 @@ function screen:toggleSwitch(args)
   }
   switchObject.click = function(x, y, button)
     switchObject.state = not switchObject.state -- Toggle the state
-    if args.click then
-      args.click(x, y, button, switchObject.state) -- Call the click function if it exists
+    if args.callback then
+      args.callback(x, y, button, switchObject.state) -- Call the callback function if it exists
     end
   end
   switchObject.draw = function()
