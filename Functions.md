@@ -50,3 +50,17 @@
 **Parameters:** `widgetObject` - the widget object to remove **or** `widgetID` - the ID of the widget to remove
 
 **Returns:** nothing
+
+## `screenObject:getObjects()`
+**Description:** returns a table containing all widget objects
+
+**Parameters:** none
+
+**Returns:** a table containing all widget objects
+
+## `screenObject:setObjects(objects)`
+**Description:** sets the widget objects
+
+**Parameters:** `objects` - a table containing all widget objects
+
+**Returns:** nothing
