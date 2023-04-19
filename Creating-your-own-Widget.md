@@ -1,12 +1,10 @@
-# Creating your own Widget
-
 This is a guide on how to create your own widget for cctinker. This guide assumes you have a basic understanding of how cctinker works.
 
 In this Tutorial we will create a Toggle switch.
 
-## Creating the widget
+# Creating the widget
 
-### Creating the function
+## Creating the function
 
 First create a function with the like this: `function screenObject:widgetName(args)`. This function will be called when you want to create a widget. 
 
@@ -18,7 +16,7 @@ function screenObject:toggleSwitch(args)
 end
 ```
 
-### Creating the widget table
+## Creating the widget table
 
 The first argument of the `_checkArgs()` function is the table of arguments, the second is a table of required arguments. If any of the required arguments are missing, an error will be thrown.
 
@@ -54,7 +52,7 @@ function screen:toggleSwitch(args)
 end
 ```
 
-### Clicking the widget
+## Clicking the widget
 
 If your widget can also be clicked, you need to add a `click` function to the widget table. This function will be called with the arguments `x, y, button` when the widget is clicked. X and Y beeing the position of the click, and button the mouse button that was clicked. 
 
@@ -86,7 +84,7 @@ function screen:toggleSwitch(args)
 end
 ```
 
-### Drawing the widget
+## Drawing the widget
 
 Now we need to draw the widget. We can do this by adding a `draw` function to the widget table. 
 
@@ -129,7 +127,7 @@ function screen:toggleSwitch(args)
 end
 ```
 
-### Adding the widget to the screen
+## Adding the widget to the screen
 
 Now we need to add the widget to the screen. We can do this by adding the widget table to the `screenObjects` table, which stores all currently displayed screenObjects. Then return the widget table. 
 
