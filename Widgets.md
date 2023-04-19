@@ -14,6 +14,7 @@ Widgets have a unique ID, which is normally assigned automatically, but can be m
 * [screenObject:textarea](#screenobjecttextareaargs)
 * [screenObject:button](#screenobjectbuttonargs)
 * [screenObject:checkbox](#screenobjectcheckboxargs)
+* [screenObject:toggleSwitch](#screenobjecttoggleswitchargs)
 
 ## `screenObject:text(args)`
 **Description:** creates and adds a text widget to the screen
@@ -68,6 +69,21 @@ Widgets have a unique ID, which is normally assigned automatically, but can be m
 * `background` - the background color of the text (optional, default: `colors.black`)
 * `checked` - whether the checkbox is checked or not (optional, default: `false`)
 * `callback` - the function to call when the checkbox is clicked (parameters: `x`, `y`, `button`, `checked`)
+* `id` - manually assign an ID to the widget
+
+**Returns:** the widget object
+
+## `screenObject:switch(args)`
+**Description:** creates and adds a switch widget to the screen
+
+**Parameters:** `args` - a table containing the following values:
+* `x` - the x position of the widget
+* `y` - the y position of the widget
+* `text` - the text to display
+* `color` - the color of the text (optional, default: `colors.white`)
+* `background` - the background color of the text (optional, default: `colors.black`)
+* `state` - whether the switch is checked or not (optional, default: `false`)
+* `callback` - the function to call when the switch is clicked (parameters: `x`, `y`, `button`, `state`)
 * `id` - manually assign an ID to the widget
 
 **Returns:** the widget object
