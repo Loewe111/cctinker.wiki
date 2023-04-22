@@ -73,6 +73,18 @@ Widgets have a unique ID, which is normally assigned automatically, but can be m
 
 **Returns:** the widget object
 
+## `screenObject:radio(args)`
+**Description:** creates and adds a radio widget to the screen
+
+**Parameters:** `args` - a table containing the following values:
+* `x` - the x position of the widget
+* `y` - the y position of the widget
+* `color` - the color of the text (optional, default: `colors.white`)
+* `background` - the background color of the text (optional, default: `colors.black`)
+* `options` - a table containing the options to display
+* `selected` - the selected option (optional, default: `1`)
+* `callback` - the function to call when the radio is changed (optional, parameters: `selected`)
+
 ## `screenObject:switch(args)`
 **Description:** creates and adds a switch widget to the screen
 
@@ -84,6 +96,22 @@ Widgets have a unique ID, which is normally assigned automatically, but can be m
 * `background` - the background color of the text (optional, default: `colors.black`)
 * `state` - whether the switch is checked or not (optional, default: `false`)
 * `callback` - the function to call when the switch is clicked (parameters: `x`, `y`, `button`, `state`)
+* `id` - manually assign an ID to the widget
+
+**Returns:** the widget object
+
+## `screenObject:input(args)`
+**Description:** creates and adds an input widget to the screen
+
+**Parameters:** `args` - a table containing the following values:
+* `x` - the x position of the widget
+* `y` - the y position of the widget
+* `width` - the width of the widget (optional, default: length of the placeholder text)
+* `placeholder` - the placeholder text to display
+* `color` - the color of the text (optional, default: `colors.white`)
+* `background` - the background color of the text (optional, default: `colors.black`)
+* `placeholderColor` - the color of the placeholder text (optional, default: `colors.gray`)
+* `callback` - the function to call when the input is changed (parameters: `text`)
 * `id` - manually assign an ID to the widget
 
 **Returns:** the widget object
