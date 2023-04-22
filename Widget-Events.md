@@ -1,5 +1,3 @@
-# **This is still beeing implemented!**
-
 Widgets can subscribe to events using functions. The function will be called when the event is emitted.
 
 To subscribe to add one of the following functions to your widget:
@@ -21,6 +19,10 @@ Called when the user scrolls the mouse wheel while the mouse is over the widget.
 ### `event_char(char)`
 
 Called when the user types a character on the keyboard.
+
+### `event_key(key, keycode, holding)`
+
+Called when a key is pressed.
 
 ### `event_paste(text)`
 
