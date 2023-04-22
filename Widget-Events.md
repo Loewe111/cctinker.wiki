@@ -10,6 +10,10 @@ To subscribe to add one of the following functions to your widget:
 
 Called when the user clicks the mouse on the widget.
 
+### `event_defocus(x, y, button)`
+
+Called when the user clicks the mouse on the screen outside the widgetd.
+
 ### `event_scroll(direction)`
 
 Called when the user scrolls the mouse wheel while the mouse is over the widget.
