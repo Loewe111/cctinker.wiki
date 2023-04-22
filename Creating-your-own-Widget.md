@@ -52,9 +52,31 @@ function screen:toggleSwitch(args)
 end
 ```
 
-## Clicking the widget
+## Clicking the widget / Events
 
-If your widget can also be clicked, you need to add a `click` function to the widget table. This function will be called with the arguments `x, y, button` when the widget is clicked. X and Y beeing the position of the click, and button the mouse button that was clicked. 
+Widgets can subscribe to events using functions. The function will be called when the event is emitted.
+
+To subscribe to add one of the following functions to your widget:
+
+### `event_click(x, y, button)`
+Called when the user clicks the mouse on the widget.
+
+### `event_defocus(x, y, button)`
+Called when the user clicks the mouse on the screen outside the widgetd.
+
+### `event_scroll(direction)`
+Called when the user scrolls the mouse wheel while the mouse is over the widget.
+
+### `event_char(char)`
+Called when the user types a character on the keyboard.
+
+### `event_key(key, keycode, holding)`
+Called when a key is pressed.
+
+### `event_paste(text)`
+Called when the user pastes text into the widget.
+
+Meaning If your widget be clicked, you need to add a `event_click` function to the widget table. This function will be called with the arguments `x, y, button` when the widget is clicked. X and Y beeing the position of the click, and button the mouse button that was clicked. 
 
 As our example widget is a toggle switch, we want to change the state when it is clicked. We can do this by changing the `state` value in the widget table. 
 
@@ -75,7 +97,7 @@ function screen:toggleSwitch(args)
     background = args.background or colors.black, -- The background color, default is black
     state = args.state or false, -- The state of the switch, default is off
   }
-  switchObject.click = function(x, y, button)
+  switchObject.event_click = function(x, y, button)
     switchObject.state = not switchObject.state -- Toggle the state
     if args.callback then
       args.callback(x, y, button, switchObject.state) -- Call the callback function if it exists
