@@ -110,6 +110,21 @@ end
 
 Now we need to draw the widget. We can do this by adding a `draw` function to the widget table. 
 
+Not all the normal term functions are available for widgets. The following functions are available:
+
+- `write(text)`
+- `blit(text, textColor, backgroundColor)`
+- `getCursorPos() -> x, y`
+- `setCursorPos(x, y)`
+- `getTextColor() -> color`
+- `setTextColor(color)`
+- `getBackgroundColor() -> color`
+- `setBackgroundColor(color)`
+
+The `setCursorBlink` function works a bit different from the normal function from the term object, it takes three arguments now: `setCursorBlink(blink, x, y)` blink say if the blink is enabled and x, y specifies the position of the blinking cursor.
+
+The functions get called directly on `self` like this: `self:write("Hello, World!")`
+
 ```lua
 function screen:toggleSwitch(args)
   self:_checkArgs(args, {"x", "y", "text"}) -- Error if required args are missing
@@ -134,17 +149,17 @@ function screen:toggleSwitch(args)
   switchObject.draw = function()
     self.term.setCursorPos(switchObject.x, switchObject.y) -- Set the cursor position to the x and y of the widget
     if switchObject.state then -- If the state is true, draw the switch in the on position
-      self.term.setTextColor(colors.white)
-      self.term.setBackgroundColor(colors.lime)
-      self.term.write("  |")
+      self:setTextColor(colors.white)
+      self:setBackgroundColor(colors.lime)
+      self:write("  |")
     else -- If the state is false, draw the switch in the off position
-      self.term.setTextColor(colors.white)
-      self.term.setBackgroundColor(colors.red)
-      self.term.write("|  ")
+      self:setTextColor(colors.white)
+      self:setBackgroundColor(colors.red)
+      self:write("|  ")
     end
-    self.term.setTextColor(switchObject.color)
-    self.term.setBackgroundColor(switchObject.background)
-    self.term.write(" " .. switchObject.text) -- Draw the text
+    self:setTextColor(switchObject.color)
+    self:setBackgroundColor(switchObject.background)
+    self:write(" " .. switchObject.text) -- Draw the text
   end
 end
 ```
@@ -179,17 +194,17 @@ function screen:toggleSwitch(args)
   switchObject.draw = function()
     self.term.setCursorPos(switchObject.x, switchObject.y) -- Set the cursor position to the x and y of the widget
     if switchObject.state then -- If the state is true, draw the switch in the on position
-      self.term.setTextColor(colors.white)
-      self.term.setBackgroundColor(colors.lime)
-      self.term.write("  |")
+      self:setTextColor(colors.white)
+      self:setBackgroundColor(colors.lime)
+      self:write("  |")
     else -- If the state is false, draw the switch in the off position
-      self.term.setTextColor(colors.white)
-      self.term.setBackgroundColor(colors.red)
-      self.term.write("|  ")
+      self:setTextColor(colors.white)
+      self:setBackgroundColor(colors.red)
+      self:write("|  ")
     end
-    self.term.setTextColor(switchObject.color)
-    self.term.setBackgroundColor(switchObject.background)
-    self.term.write(" " .. switchObject.text) -- Draw the text
+    self:setTextColor(switchObject.color)
+    self:setBackgroundColor(switchObject.background)
+    self:write(" " .. switchObject.text) -- Draw the text
   end
   
   self.screenObjects[switchObject.id] = switchObject -- Add the widget to the screenObjects table
