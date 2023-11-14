@@ -19,6 +19,8 @@ Widgets have a unique ID, which is normally assigned automatically, but can be m
 ## `screenObject:text(args)`
 **Description:** creates and adds a text widget to the screen
 
+![grafik](https://github.com/Loewe111/cctinker/assets/78087018/c18608f9-2353-4c53-9c41-21341a88aa4c)
+
 **Parameters:** `args` - a table containing the following values:
 * `x` - the x position of the widget
 * `y` - the y position of the widget
@@ -31,6 +33,8 @@ Widgets have a unique ID, which is normally assigned automatically, but can be m
 
 ## `screenObject:textarea(args)`
 **Description:** creates and adds a textarea widget to the screen, which wraps text in the given width
+
+![grafik](https://github.com/Loewe111/cctinker/assets/78087018/74dc68e5-83f0-4cfe-9014-3d39194e451e)
 
 **Parameters:** `args` - a table containing the following values:
 * `x` - the x position of the widget
@@ -47,6 +51,8 @@ Widgets have a unique ID, which is normally assigned automatically, but can be m
 ## `screenObject:button(args)`
 **Description:** creates and adds a button widget to the screen
 
+![grafik](https://github.com/Loewe111/cctinker/assets/78087018/42671558-d50c-4051-934a-e6bce8377778)
+
 **Parameters:** `args` - a table containing the following values:
 * `x` - the x position of the widget
 * `y` - the y position of the widget
@@ -60,6 +66,8 @@ Widgets have a unique ID, which is normally assigned automatically, but can be m
 
 ## `screenObject:checkbox(args)`
 **Description:** creates and adds a checkbox widget to the screen
+
+![grafik](https://github.com/Loewe111/cctinker/assets/78087018/8c47f032-9c18-4603-8056-cbf352da5d60)
 
 **Parameters:** `args` - a table containing the following values:
 * `x` - the x position of the widget
@@ -76,6 +84,8 @@ Widgets have a unique ID, which is normally assigned automatically, but can be m
 ## `screenObject:radio(args)`
 **Description:** creates and adds a radio widget to the screen
 
+![grafik](https://github.com/Loewe111/cctinker/assets/78087018/8d7d56cd-d394-43b6-9369-c7e9562649a4)
+
 **Parameters:** `args` - a table containing the following values:
 * `x` - the x position of the widget
 * `y` - the y position of the widget
@@ -87,6 +97,8 @@ Widgets have a unique ID, which is normally assigned automatically, but can be m
 
 ## `screenObject:switch(args)`
 **Description:** creates and adds a switch widget to the screen
+
+![grafik](https://github.com/Loewe111/cctinker/assets/78087018/42b84fdc-1627-4aee-80d1-b1e751347a7d)
 
 **Parameters:** `args` - a table containing the following values:
 * `x` - the x position of the widget
@@ -102,6 +114,8 @@ Widgets have a unique ID, which is normally assigned automatically, but can be m
 
 ## `screenObject:input(args)`
 **Description:** creates and adds an input widget to the screen
+
+![grafik](https://github.com/Loewe111/cctinker/assets/78087018/33601006-0e87-4e8a-9fcb-d3357ec902c0)
 
 **Parameters:** `args` - a table containing the following values:
 * `x` - the x position of the widget
@@ -119,6 +133,8 @@ Widgets have a unique ID, which is normally assigned automatically, but can be m
 ## `screenObject:inputArea(args)`
 **Description:** creates and adds an input Area widget to the screen
 
+![grafik](https://github.com/Loewe111/cctinker/assets/78087018/9b602b2c-724d-45de-b020-abdc8223afe9)
+
 **Parameters:** `args` - a table containing the following values:
 * `x` - the x position of the widget
 * `y` - the y position of the widget
@@ -135,6 +151,8 @@ Widgets have a unique ID, which is normally assigned automatically, but can be m
 
 ## `screenObject:tabSwitch(args)`
 **Description:** creates and adds a tab switch widget to the screen
+
+![grafik](https://github.com/Loewe111/cctinker/assets/78087018/26a45eec-9e78-4703-975a-a6be4d3a6ce5)
 
 **Parameters:** `args` - a table containing the following values:
 * `x` - the x position of the widget
