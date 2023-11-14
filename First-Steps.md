@@ -20,7 +20,7 @@ local cctinker = require("cctinker")
 
 ## **Important notes**
 
-ccTinker is object-oriented, meaning you need to call functions with a colon, not a dot (`screen:loop()` instead of `screen.loop`).
+ccTinker is object-oriented, meaning you need to call functions with a colon, not a dot (`screen:loop()` instead of `screen.loop()`).
 
 ## Creating a screen object
 
