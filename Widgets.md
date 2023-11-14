@@ -165,3 +165,39 @@ Widgets have a unique ID, which is normally assigned automatically, but can be m
 * `id` - manually assign an ID to the widget
 
 **Returns:** the widget object
+
+## `screenObject:progressBar(args)`
+**Description:** creates and adds a Progress Bar to the screen
+
+![grafik](https://github.com/Loewe111/cctinker/assets/78087018/da9c7bb0-d32c-4b63-8995-811b31976d2d)
+
+**Parameters:** `args` - a table containing the following values:
+* `x` - the x position of the widget
+* `y` - the y position of the widget
+* `width` - the width of the widget
+* `color` - the color of the finished progress (optional, default: `colors.white`)
+* `background` - the background color of the progress bar (optional, default: `colors.black`)
+* `progress` - the shown progress of the progressbar (0 to 1)
+* `id` - manually assign an ID to the widget
+
+**Returns:** the widget object
+
+## `screenObject:slider(args)`
+**Description:** creates and adds a Slider to the screen
+
+![grafik](https://github.com/Loewe111/cctinker/assets/78087018/2a6267b5-b05f-4913-bcd8-b1803fdb60ac)
+
+**Parameters:** `args` - a table containing the following values:
+* `x` - the x position of the widget
+* `y` - the y position of the widget
+* `width` - the width of the widget
+* `min` - minimum value of the slider
+* `max` - maximum value of the slider
+* `color` - the color of the slider thumb (optional, default: `colors.white`)
+* `background` - the background color of the slider (optional, default: `colors.black`)
+* `value` - the default value of the slider
+* `callback` - the function to call when the value is changed (parameters: `text`)
+* `id` - manually assign an ID to the widget
+
+**Returns:** the widget object
+
